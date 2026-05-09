@@ -1,0 +1,11 @@
+torch>=2.1.0
+torchvision>=0.16.0
+numpy
+wandb
+einops
+tqdm
+pyyaml
+matplotlib
+scikit-learn     # For probing experiments
+gymnasium        # For environment interaction
+h5py             # For dataset loading (LeWM uses HDF5)
